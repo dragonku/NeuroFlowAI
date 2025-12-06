@@ -1,0 +1,5 @@
+{
+  "name": "Neuro-Flow AI",
+  "description": "A real-time EEG visualization tool with Adaptive UI driven by Gemini cognitive load analysis.",
+  "requestFramePermissions": []
+}
